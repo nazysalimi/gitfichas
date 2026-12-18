@@ -1,8 +1,4 @@
-# GitFichas
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/66b3d264-55b3-4051-a693-49c7107a2b8f/deploy-status)](https://app.netlify.com/sites/gitfichas/deploys)
-
-## Quick Setup
+hello
 
 To get started with GitFichas development, run the setup script to install all required dependencies:
 
